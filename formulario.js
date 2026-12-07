@@ -1,0 +1,12 @@
+const $=s=>document.querySelector(s);
+$('#loginTab')?.addEventListener('click',()=>location.href='login.html');
+$('#cadastroTab')?.addEventListener('click',()=>location.href='cadastro.html');
+document.querySelectorAll('.toggle-password').forEach(i=>{i.setAttribute('role','button');i.tabIndex=0;i.setAttribute('aria-label','Mostrar ou ocultar senha');
+const f=()=>{const inp=i.parentElement.querySelector('input'),s=inp.type==='password';inp.type=s?'text':'password';i.classList.toggle('fa-eye',!s);i.classList.toggle('fa-eye-slash',s)};
+i.onclick=f;i.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();f()}}});
+$('.google-button')?.addEventListener('click',e=>{window.from=e.currentTarget;abrir('google')});
+$('.forgot-password')?.addEventListener('click',e=>{e.preventDefault();window.from=e.currentTarget;abrir('recuperar')});
+const cpf=$('#cpf');cpf?.addEventListener('input',()=>{let v=cpf.value.replace(/\D/g,'').slice(0,11);cpf.value=v.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})(\d{1,2})$/,'$1-$2')});
+$('#loginForm')?.addEventListener('submit',e=>{e.preventDefault();location.href='index.html'});
+$('#cadastroForm')?.addEventListener('submit',e=>{e.preventDefault();const a=$('#senha'),b=$('#senha2');
+if(a.value!==b.value){b.setCustomValidity('As senhas não coincidem');b.reportValidity();b.oninput=()=>b.setCustomValidity('');return}location.href='index.html'});

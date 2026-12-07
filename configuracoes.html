@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configurações · GymFlow</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="app" data-page="config">
+<header id="topbar"></header>
+<main class="cfg">
+<h1>Configurações</h1><p>Personalize sua experiência no GymFlow</p>
+<div class="tabs2" role="tablist"><button class="on" data-tab="p1"><i class="fa-regular fa-user"></i>Minha Conta</button><button data-tab="p2"><i class="fa-regular fa-bell"></i>Notificações</button><button data-tab="p3"><i class="fa-solid fa-lock"></i>Privacidade</button><button data-tab="p4"><i class="fa-regular fa-circle-question"></i>Ajuda</button></div>
+<div>
+<section class="panel" id="p1"><h2>Minha conta</h2><p class="sub">Atualize suas informações pessoais</p><hr>
+<div class="acc"><div class="av"><img class="pix" src="img/avatar-user.png" alt="Seu avatar">Vinícius<br><button class="alt" data-m="avatar">Alterar avatar</button></div>
+<form onsubmit="event.preventDefault();abrir('salvas')"><label class="fld">Nome<input placeholder="Nome" autocomplete="name"></label><label class="fld">E-mail<input type="email" placeholder="Email" autocomplete="email"></label><label class="fld">Telefone<input type="tel" placeholder="Telefone" autocomplete="tel"></label><button class="sv">Salvar Alterações</button></form></div></section>
+<section class="panel" id="p2" hidden><h2>Notificações</h2><p class="sub">Escolha como acompanhar seus treinos e seu plano.</p><hr><button class="sv" data-m="prefnotif">Preferências de notificações</button></section>
+<section class="panel" id="p3" hidden><h2>Privacidade</h2><p class="sub">Gerencie a visibilidade do seu progresso.</p><hr><button class="sv" data-m="priv">Privacidade da conta</button></section>
+<section class="panel" id="p4" hidden><h2>Ajuda</h2><p class="sub">Conheça os caminhos principais do GymFlow.</p><hr><button class="sv" data-m="ajuda">Como posso ajudar?</button></section>
+</div></main>
+<script src="app.js"></script>
+</body>
+</html>

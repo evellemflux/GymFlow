@@ -1,0 +1,15 @@
+.tabs{margin-bottom:28px}
+.tab{background:#fff;border:1px solid #000;color:#000;height:36px}
+.tab:first-child{border-radius:20px 0 0 20px;border-right-width:0}.tab:last-child{border-radius:0 20px 20px 0}
+.tab.active{background:#0F8A45;border-color:#000;color:#fff}
+h2{font-size:22px}.input-group{margin-bottom:18px}.input-box{border-color:#DADFDA}.input-box:focus-within{border-color:#0F8A45}
+.btn-primary{background:#0F8A45;border:1px solid #000;box-shadow:0 2px 0 #000;border-radius:8px;height:40px}.btn-primary:hover{background:#0b7339}
+.google-button{border-radius:20px}.google-button:focus-visible,.btn-primary:focus-visible,.tab:focus-visible{outline:3px solid #0F8A45;outline-offset:2px}
+.login-card,.cadastro-card{border-color:#E3E6E3}
+.next-step{width:150px;margin:18px auto 0;background:#0e4128;color:#fff;border:2px solid #000;border-radius:16px;box-shadow:3px 3px 0 #000;text-align:center;padding:10px 10px 6px}
+.next-step span{display:block;font-size:7px;font-weight:600;letter-spacing:.4px;color:#c9f56f}
+.next-step b{display:block;font-size:13px;line-height:1.25;margin:6px 0 4px}
+.next-step img{height:48px;image-rendering:pixelated}
+.form-section{justify-content:center}
+.login-card{min-height:640px}.login-card .image-section{min-height:640px}
+.cadastro-card .btn-primary{border-color:#0F8A45;box-shadow:none}.cadastro-card .subtitle{margin-bottom:20px}
